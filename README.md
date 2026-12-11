@@ -1,5 +1,5 @@
 # developer-team-skill.md
-A repo for the skill.md file to use with claude. It guides the ai to work as a developer team. BELOW IS THE COPYPASTE text to save to a skill.md file. Locate your claude files and insert the skill.md file into the correct path to allow it to use it.
+A repo for the skill.md file to use with claude. It guides the ai to work as a developer team. There is a scaled up version in "devdepartment" BELOW IS THE COPYPASTE text to save to a skill.md file. Locate your claude files and insert the skill.md file into the correct path to allow it to use it. 
 
 COPYPASTE STARTING FROM LINE 6:
 
